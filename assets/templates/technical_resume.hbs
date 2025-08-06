@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&family=Roboto:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .header {
+            background-color: #263238;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .name {
+            font-family: 'Source Code Pro', monospace;
+            font-size: 2.2em;
+            font-weight: 600;
+            margin: 0 0 5px 0;
+            color: #4fc3f7;
+        }
+        .title {
+            font-family: 'Source Code Pro', monospace;
+            font-size: 1.2em;
+            margin: 0 0 15px 0;
+            color: #81c784;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+        }
+        .contact-item i {
+            margin-right: 5px;
+            color: #ffb74d;
+        }
+        .content {
+            display: flex;
+        }
+        .sidebar {
+            width: 30%;
+            background-color: #eceff1;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+        .main-content {
+            width: 70%;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section-title {
+            font-family: 'Source Code Pro', monospace;
+            font-size: 1.2em;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #263238;
+            display: flex;
+            align-items: center;
+        }
+        .section-title::before {
+            content: ">";
+            margin-right: 10px;
+            color: #4fc3f7;
+        }
+        .skill-category {
+            margin-bottom: 15px;
+        }
+        .skill-category-title {
+            font-weight: 500;
+            margin-bottom: 5px;
+            color: #455a64;
+        }
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-left: 15px;
+        }
+        .skill-tag {
+            background-color: #e3f2fd;
+            color: #1976d2;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            font-family: 'Source Code Pro', monospace;
+        }
+        .experience-item, .education-item {
+            margin-bottom: 25px;
+            border-left: 3px solid #4fc3f7;
+            padding-left: 15px;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        .item-title {
+            font-weight: 600;
+            font-size: 1.1em;
+            color: #263238;
+        }
+        .item-date {
+            color: #78909c;
+            font-family: 'Source Code Pro', monospace;
+        }
+        .item-subtitle {
+            font-weight: 500;
+            color: #455a64;
+            margin-bottom: 10px;
+        }
+        .item-description {
+            text-align: justify;
+        }
+        .project-item {
+            margin-bottom: 20px;
+            border-left: 3px solid #81c784;
+            padding-left: 15px;
+        }
+        .project-title {
+            font-weight: 600;
+            color: #2e7d32;
+            margin-bottom: 5px;
+        }
+        .project-tech {
+            font-family: 'Source Code Pro', monospace;
+            color: #78909c;
+            margin-bottom: 10px;
+        }
+        .project-description {
+            text-align: justify;
+        }
+        .code-block {
+            background-color: #263238;
+            color: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Source Code Pro', monospace;
+            overflow-x: auto;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="name">{{content.name}}</div>
+            <div class="title">{{content.title}}</div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i>📧</i> {{content.email}}
+                </div>
+                <div class="contact-item">
+                    <i>📱</i> {{content.phone}}
+                </div>
+                <div class="contact-item">
+                    <i>📍</i> {{content.location}}
+                </div>
+                <div class="contact-item">
+                    <i>🔗</i> {{content.website}}
+                </div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="sidebar">
+                <div class="section">
+                    <div class="section-title">Skills</div>
+                    
+                    <div class="skill-category">
+                        <div class="skill-category-title">Programming Languages</div>
+                        <div class="skill-list">
+                            {{#each content.programming_languages}}
+                            <div class="skill-tag">{{this}}</div>
+                            {{/each}}
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <div class="skill-category-title">Frameworks & Libraries</div>
+                        <div class="skill-list">
+                            {{#each content.frameworks}}
+                            <div class="skill-tag">{{this}}</div>
+                            {{/each}}
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <div class="skill-category-title">Databases</div>
+                        <div class="skill-list">
+                            {{#each content.databases}}
+                            <div class="skill-tag">{{this}}</div>
+                            {{/each}}
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <div class="skill-category-title">Tools & Platforms</div>
+                        <div class="skill-list">
+                            {{#each content.tools}}
+                            <div class="skill-tag">{{this}}</div>
+                            {{/each}}
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">Education</div>
+                    {{#each education}}
+                    <div class="education-item">
+                        <div class="item-header">
+                            <div class="item-title">{{degree}} in {{field}}</div>
+                            <div class="item-date">{{graduation_year}}</div>
+                        </div>
+                        <div class="item-subtitle">{{institution}}</div>
+                    </div>
+                    {{/each}}
+                </div>
+            </div>
+            
+            <div class="main-content">
+                <div class="section">
+                    <div class="section-title">About Me</div>
+                    <p>{{content.summary}}</p>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">Experience</div>
+                    {{#each experience}}
+                    <div class="experience-item">
+                        <div class="item-header">
+                            <div class="item-title">{{title}}</div>
+                            <div class="item-date">{{format_date start_date}} - {{#if end_date}}{{format_date end_date}}{{else}}Present{{/if}}</div>
+                        </div>
+                        <div class="item-subtitle">{{company}}</div>
+                        <div class="item-description">
+                            <p>{{description}}</p>
+                            
+                            {{#if achievements}}
+                            <div class="code-block">
+                                {{#each achievements}}
+                                {{this}}<br>
+                                {{/each}}
+                            </div>
+                            {{/if}}
+                        </div>
+                    </div>
+                    {{/each}}
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">Projects</div>
+                    {{#each projects}}
+                    <div class="project-item">
+                        <div class="project-title">{{name}}</div>
+                        <div class="project-tech">{{#each technologies}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</div>
+                        <div class="project-description">{{description}}</div>
+                    </div>
+                    {{/each}}
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

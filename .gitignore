@@ -1,0 +1,810 @@
+# Rust
+/target/
+**/*.rs.bk
+Cargo.lock
+*.pdb
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+log/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+.env.local
+.env.production
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Application specific
+config.toml
+config.json
+config.yaml
+config.yml
+*.config.json
+*.config.yaml
+*.config.yml
+
+# Firebase
+firebase-service-account.json
+firebase-debug.log
+.firebase/
+
+# API Keys and Secrets
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+secrets.json
+.env.local
+.env.production
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Application data
+data/
+uploads/
+downloads/
+cache/
+
+# Build artifacts
+build/
+dist/
+out/
+
+# Test artifacts
+test-results/
+coverage/
+
+# Documentation builds
+docs/_build/
+docs/build/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+
+# Application specific for TC_PickMeApply
+applications/
+resumes/
+cover_letters/
+job_data/
+company_data/
+user_profiles/
+analytics_data/
+scraping_cache/
+job_cache/
+temp_apps/
+temp_resumes/
+temp_cover_letters/
+app_state.json
+user_state.json
+session_data.json
+job_board_credentials.json
+api_keys.json
+ai_config.json
+firebase_config.json
+app.log
+error.log
+access.log
+
+# AI model files
+models/
+*.model
+*.bin
+
+# Scraping cache
+scraping_cache/
+job_cache/
+
+# User uploads
+uploads/
+user_files/
+
+# Temporary application files
+temp_apps/
+temp_resumes/
+temp_cover_letters/
+
+# Debug files
+debug.log
+debug_*.log
+
+# Performance profiling
+*.prof
+*.trace
+
+# Memory dumps
+*.dmp
+*.hprof
+
+# Crash reports
+crash-reports/
+*.crash
+
+# Application state
+app_state.json
+user_state.json
+session_data.json
+
+# Job board credentials
+job_board_credentials.json
+api_keys.json
+
+# AI provider configurations
+ai_config.json
+openai_config.json
+ollama_config.json
+
+# Firebase configuration
+firebase_config.json
+firebase_rules.json
+
+# Application logs
+app.log
+error.log
+access.log
+
+# Screenshots and captures
+screenshots/
+captures/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.avi
+
+# Development tools
+.vscode/
+.idea/
+*.sublime-*
+.atom/
+.brackets.json
+
+# Git hooks
+.git/hooks/
+
+# Package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Kubernetes
+*.yaml
+*.yml
+kubeconfig
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Ansible
+*.retry
+
+# Vagrant
+.vagrant/
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Rust specific
+**/*.rs.bk
+*.pdb
+
+# Cargo
+Cargo.lock
+
+# Rust build artifacts
+target/
+**/target/
+
+# Rust documentation
+doc/
+
+# Rust profiling
+*.prof
+
+# Rust coverage
+*.profraw
+
+# Rust test artifacts
+test-results/
+
+# Rust benchmarks
+benches/
+
+# Rust examples
+examples/
+
+# Rust integration tests
+tests/
+
+# Rust documentation
+docs/
+
+# Rust workspace
+Cargo.workspace
+
+# Rust registry
+registry/
+
+# Rust git dependencies
+.git/
+
+# Rust local dependencies
+vendor/
+
+# Rust cross-compilation
+cross/
+
+# Rust wasm
+pkg/
+dist/
+
+# Rust embedded
+.embed/
+
+# Rust no_std
+.no_std/
+
+# Rust async
+.async/
+
+# Rust tokio
+.tokio/
+
+# Rust serde
+.serde/
+
+# Rust diesel
+diesel.toml
+
+# Rust rocket
+Rocket.toml
+
+# Rust actix
+actix.toml
+
+# Rust warp
+warp.toml
+
+# Rust axum
+axum.toml
+
+# Rust tonic
+tonic.toml
+
+# Rust prost
+prost.toml
+
+# Rust sqlx
+sqlx-data.json
+
+# Rust clap
+clap.toml
+
+# Rust structopt
+structopt.toml
+
+# Rust derive_more
+derive_more.toml
+
+# Rust thiserror
+thiserror.toml
+
+# Rust anyhow
+anyhow.toml
+
+# Rust eyre
+eyre.toml
+
+# Rust tracing
+tracing.toml
+
+# Rust log
+log.toml
+
+# Rust env_logger
+env_logger.toml
+
+# Rust fern
+fern.toml
+
+# Rust simplelog
+simplelog.toml
+
+# Rust chrono
+chrono.toml
+
+# Rust time
+time.toml
+
+# Rust uuid
+uuid.toml
+
+# Rust rand
+rand.toml
+
+# Rust reqwest
+reqwest.toml
+
+# Rust ureq
+ureq.toml
+
+# Rust surf
+surf.toml
+
+# Rust isahc
+isahc.toml
+
+# Rust attohttpc
+attohttpc.toml
+
+# Rust curl
+curl.toml
+
+# Rust hyper
+hyper.toml
+
+# Rust tower
+tower.toml
+
+# Rust axum
+axum.toml
+
+# Rust warp
+warp.toml
+
+# Rust actix-web
+actix-web.toml
+
+# Rust rocket
+rocket.toml
+
+# Rust tide
+tide.toml
+
+# Rust gotham
+gotham.toml
+
+# Rust salvo
+salvo.toml
+
+# Rust poem
+poem.toml
+
+# Rust ntex
+ntex.toml
+
+# Rust yew
+yew.toml
+
+# Rust leptos
+leptos.toml
+
+# Rust sycamore
+sycamore.toml
+
+# Rust percy
+percy.toml
+
+# Rust dominator
+dominator.toml
+
+# Rust seed
+seed.toml
+
+# Rust dodrio
+dodrio.toml
+
+# Rust stdweb
+stdweb.toml
+
+# Rust wasm-bindgen
+wasm-bindgen.toml
+
+# Rust wasm-pack
+wasm-pack.toml
+
+# Rust trunk
+trunk.toml
+
+# Rust web-sys
+web-sys.toml
+
+# Rust js-sys
+js-sys.toml
+
+# Rust console_error_panic_hook
+console_error_panic_hook.toml
+
+# Rust wee_alloc
+wee_alloc.toml
+
+# Rust serde_json
+serde_json.toml
+
+# Rust toml
+toml.toml
+
+# Rust yaml
+yaml.toml
+
+# Rust ron
+ron.toml
+
+# Rust bincode
+bincode.toml
+
+# Rust csv
+csv.toml
+
+# Rust xlsx
+xlsx.toml
+
+# Rust sqlx
+sqlx.toml
+
+# Rust diesel
+diesel.toml
+
+# Rust sea-orm
+sea-orm.toml
+
+# Rust rusqlite
+rusqlite.toml
+
+# Rust postgres
+postgres.toml
+
+# Rust mysql
+mysql.toml
+
+# Rust redis
+redis.toml
+
+# Rust mongodb
+mongodb.toml
+
+# Rust elasticsearch
+elasticsearch.toml
+
+# Rust solr
+solr.toml
+
+# Rust meilisearch
+meilisearch.toml
+
+# Rust tantivy
+tantivy.toml
+
+# Rust indico
+indico.toml
+
+# Rust indico-server
+indico-server.toml
+
+# Rust indico-client
+indico-client.toml
+
+# Rust indico-core
+indico-core.toml
+
+# Rust indico-macros
+indico-macros.toml
+
+# Rust indico-derive
+indico-derive.toml
+
+# Rust indico-serde
+indico-serde.toml
+
+# Rust indico-json
+indico-json.toml
+
+# Rust indico-yaml
+indico-yaml.toml
+
+# Rust indico-toml
+indico-toml.toml
+
+# Rust indico-csv
+indico-csv.toml
+
+# Rust indico-xlsx
+indico-xlsx.toml
+
+# Rust indico-sqlx
+indico-sqlx.toml
+
+# Rust indico-diesel
+indico-diesel.toml
+
+# Rust indico-sea-orm
+indico-sea-orm.toml
+
+# Rust indico-rusqlite
+indico-rusqlite.toml
+
+# Rust indico-postgres
+indico-postgres.toml
+
+# Rust indico-mysql
+indico-mysql.toml
+
+# Rust indico-redis
+indico-redis.toml
+
+# Rust indico-mongodb
+indico-mongodb.toml
+
+# Rust indico-elasticsearch
+indico-elasticsearch.toml
+
+# Rust indico-solr
+indico-solr.toml
+
+# Rust indico-meilisearch
+indico-meilisearch.toml
+
+# Rust indico-tantivy
+indico-tantivy.toml
+
+# Rust indico-server
+indico-server.toml
+
+# Rust indico-client
+indico-client.toml
+
+# Rust indico-core
+indico-core.toml
+
+# Rust indico-macros
+indico-macros.toml
+
+# Rust indico-derive
+indico-derive.toml
+
+# Rust indico-serde
+indico-serde.toml
+
+# Rust indico-json
+indico-json.toml
+
+# Rust indico-yaml
+indico-yaml.toml
+
+# Rust indico-toml
+indico-toml.toml
+
+# Rust indico-csv
+indico-csv.toml
+
+# Rust indico-xlsx
+indico-xlsx.toml
+
+# Rust indico-sqlx
+indico-sqlx.toml
+
+# Rust indico-diesel
+indico-diesel.toml
+
+# Rust indico-sea-orm
+indico-sea-orm.toml
+
+# Rust indico-rusqlite
+indico-rusqlite.toml
+
+# Rust indico-postgres
+indico-postgres.toml
+
+# Rust indico-mysql
+indico-mysql.toml
+
+# Rust indico-redis
+indico-redis.toml
+
+# Rust indico-mongodb
+indico-mongodb.toml
+
+# Rust indico-elasticsearch
+indico-elasticsearch.toml
+
+# Rust indico-solr
+indico-solr.toml
+
+# Rust indico-meilisearch
+indico-meilisearch.toml
+
+# Rust indico-tantivy
+indico-tantivy.toml
+
+# TC_PickMeApply specific
+applications/
+resumes/
+cover_letters/
+job_data/
+company_data/
+user_profiles/
+analytics_data/
+scraping_cache/
+job_cache/
+temp_apps/
+temp_resumes/
+temp_cover_letters/
+app_state.json
+user_state.json
+session_data.json
+job_board_credentials.json
+api_keys.json
+ai_config.json
+firebase_config.json
+app.log
+error.log
+access.log

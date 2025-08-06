@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cover Letter</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        .user-info {
+            flex: 2;
+        }
+        .user-name {
+            font-size: 1.5em;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        .user-contact {
+            color: #7f8c8d;
+        }
+        .date {
+            flex: 1;
+            text-align: right;
+            color: #7f8c8d;
+        }
+        .recipient {
+            margin-bottom: 25px;
+        }
+        .recipient-name {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .recipient-title {
+            color: #7f8c8d;
+            margin-bottom: 5px;
+        }
+        .company {
+            color: #7f8c8d;
+        }
+        .salutation {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+        .paragraph {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        .highlight {
+            background-color: #fff9e6;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        .closing {
+            margin-top: 30px;
+            font-weight: 600;
+        }
+        .signature {
+            margin-top: 20px;
+            font-family: 'Segoe Script', cursive;
+            font-size: 1.2em;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="user-info">
+                <div class="user-name">{{user_name}}</div>
+                <div class="user-contact">{{user_contact}}</div>
+            </div>
+            <div class="date">{{date}}</div>
+        </div>
+        
+        <div class="recipient">
+            <div class="recipient-name">{{recipient_name}}</div>
+            <div class="recipient-title">{{recipient_title}}</div>
+            <div class="company">{{company}}</div>
+        </div>
+        
+        <div class="salutation">
+            Hi {{recipient_name}},
+        </div>
+        
+        <div class="paragraph">
+            {{content}}
+        </div>
+        
+        <div class="closing">
+            Best regards,
+        </div>
+        
+        <div class="signature">
+            {{user_name}}
+        </div>
+    </div>
+</body>
+</html>

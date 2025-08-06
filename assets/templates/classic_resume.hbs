@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            line-height: 1.4;
+            color: #000;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #000;
+            padding-bottom: 10px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .contact-info {
+            margin: 10px 0;
+            font-size: 1em;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section-title {
+            font-size: 1.2em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        .experience-item, .education-item {
+            margin-bottom: 15px;
+        }
+        .item-title {
+            font-weight: bold;
+        }
+        .item-subtitle {
+            font-style: italic;
+        }
+        .item-date {
+            float: right;
+        }
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{content.name}}</h1>
+        <div class="contact-info">
+            {{content.email}} | {{content.phone}} | {{content.location}}
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">Professional Summary</div>
+        <p>{{content.summary}}</p>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">Skills</div>
+        <ul>
+            {{#each skills}}
+            <li>{{this}}</li>
+            {{/each}}
+        </ul>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">Experience</div>
+        {{#each experience}}
+        <div class="experience-item">
+            <div class="item-title">{{title}}</div>
+            <div class="item-subtitle">{{company}}</div>
+            <div class="item-date">{{format_date start_date}} - {{#if end_date}}{{format_date end_date}}{{else}}Present{{/if}}</div>
+            <p>{{description}}</p>
+        </div>
+        {{/each}}
+    </div>
+    
+    <div class="section">
+        <div class="section-title">Education</div>
+        {{#each education}}
+        <div class="education-item">
+            <div class="item-title">{{degree}} in {{field}}</div>
+            <div class="item-subtitle">{{institution}}</div>
+            <div class="item-date">{{graduation_year}}</div>
+        </div>
+        {{/each}}
+    </div>
+</body>
+</html>
